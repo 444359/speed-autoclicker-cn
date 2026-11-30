@@ -1,6 +1,20 @@
 # 中文连点器 (Speed AutoClicker CN)
 
+**English** — A lightweight Windows auto-clicker with a fully Chinese UI, written in C# / WinForms and compiled with the .NET Framework 4.8 compiler that ships with Windows (no SDK, no runtime to install).
+
+- 1–1000 clicks per second, left/middle/right button, fixed point or follow cursor
+- Image targeting: template matching with live tracking, so moving targets still get clicked
+- Macro recording / playback (saved as `.macro` files)
+- Elevation-aware: detects UIPI-protected target windows and tells you instead of silently failing
+- Dark and light themes, global hotkeys, tray support, config auto-save
+
+**Grab the ready-to-run exe from [Releases](https://github.com/444359/speed-autoclicker-cn/releases)**, or build it yourself with `build.bat`.
+
+---
+
 一个用 C# / WinForms 手写的 Windows 连点器，**纯中文界面**，单文件 exe，不依赖 .NET SDK、不需要安装任何运行库（用系统自带的 .NET Framework 4.8 编译）。
+
+**直接下载可执行文件：[Releases](https://github.com/444359/speed-autoclicker-cn/releases)**
 
 ![深色界面](docs/dark.png)
 
